@@ -1,0 +1,156 @@
+/* basic reset */
+@import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);
+
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+body{
+    background-color:#FFF6E9;
+    min-height: 100vh;
+    display: flex;
+    padding:1rem;
+    font-family:"Poppins",sans-serif;
+}
+
+.container{
+    background-color:white;
+    border-radius:1rem;
+    box-shadow: 0 10px 40px black;
+    width:100%;
+    max-height:600px;
+    max-width:600px;
+    overflow:hidden;
+    position: absolute; /* 让它脱离文档流 */
+    top: 50%;           /* 向下移动到窗口一半 */
+    left: 50%;          /* 向右移动到窗口一半 */
+    transform: translate(-50%, -50%); /* 再拉回自己宽高的一半，实现完美居中 */
+}
+
+#start-screen h1 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+}
+
+#start-screen p {
+  color: #472f01;
+  font-size: 1rem;
+}
+
+#start-btn{
+   margin-top: 10px;
+   background-color:#FFB347;
+   color:#333;
+   border:2px solid#eadbc8;
+   border-radius:10px;
+   padding:1rem;
+   cursor:pointer;
+   text-align: center;
+   margin-left:2rem;
+   margin-right:2rem;
+   transition: all 0.3s ease;
+}
+
+#start-btn:hover{
+    background-color:#FFA07A;
+    border-color:#74360a;
+}
+
+#restart-btn{
+   margin-top: 10px;
+   background-color:#FFB347;
+   color:#333;
+   border:2px solid#eadbc8;
+   border-radius:10px;
+   padding:1rem;
+   cursor:pointer;
+   text-align: center;
+   margin-left:2rem;
+   margin-right:2rem;
+   transition: all 0.3s ease;
+}
+
+#restart-btn:hover{
+    background-color:#FFA07A;
+    border-color:#74360a;
+}
+
+.gameplay_container{
+    background-color:rgba(255,255,255,0.7);
+    border-radius:1rem;
+    box-shadow: 0 10px 40px black;
+    height: 100px;
+    width:100%;
+    max-width :1500px;
+    overflow:hidden;
+    position:absolute;
+    bottom:0;
+    left: 50%; transform: translateX(-50%);
+}
+
+.screen{
+    display:none; 
+    padding: 2rem;
+    text-align:center;
+}
+
+#gameplay-screen p {
+  margin-left: auto; 
+  margin-right: 1rem;
+  color: #333;
+  font-weight: bold;
+}
+
+.screen.active{
+    display:block;
+}
+
+.answer-container{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    margin-top: 25px; ;
+    margin-bottom:25px;
+}
+
+.answer-btn{
+   background-color:#FFB347;
+   color:#333;
+   border:2px solid#eadbc8;
+   border-radius:10px;
+   padding:1rem;
+   cursor:pointer;
+   text-align: center;
+   margin-left:2rem;
+   margin-right:2rem;
+   transition: all 0.3s ease;
+}
+
+.answer-btn.correct{
+   background-color:#e6fff0;
+   border-color:#a3f0c4;
+   color:#28a745;
+}
+
+.answer-btn.incorrect{
+   background-color:#fff0f0;
+   border-color:#ffdbdb;
+   color:#e9737f;
+}
+
+
+
+.answer-btn:hover{
+    background-color:#FFA07A;
+    border-color:#74360a;
+}
+
+#question-text{
+  color:#333;
+  font-size:1.5rem;
+  margin-bottom: 1rem;
+  line-height:1.4;
+}

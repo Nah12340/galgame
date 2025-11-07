@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Advanture Game</title>
+    <meta charset="UTF-8"><link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <div class="container">
+    <div class="screen active" id="start-screen">
+        <h1>欢迎来到嘎啦噶么</h1>
+        <p>点击下面的按钮进入嘎啦噶么</p>
+        <button id="start-btn">进入游戏</button>
+     </div>
+      <div class="screen " id="result-screen">
+       <h1>
+        <span class="ending" id="ending">0</span>
+      </h1>
+      <div class="result-info">
+      <p>You score <span id="final-score">0</span>
+
+        <div id="result-message">Good job!</div>
+        </div>
+      <button id="restart-btn">重玩</button>
+       </div>
+  </div>
+    <div class="screen" id="gameplay-screen">
+        <p>
+          好感度：<span id="satifaction">0</span>
+        </p>
+        <div id="answers-container" class="answer-container"></div>
+    <div class="gameplay_container">
+        <div class="text hearder">
+          <h2 id="question">文字</h2>
+        </div>
+      </div>
+    </div>
+  <script src="script.js"></script>
+ </body>
+</html>
